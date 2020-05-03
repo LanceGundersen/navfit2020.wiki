@@ -1,13 +1,19 @@
 Welcome to the navfit2020 wiki!
 
 ## Roadmap
-### Version 2 (Alpha) 
+### Version 1.0
+##### STATUS: Not Started
+Focus to be determined after feedback from Alpha testing.
+#### Features
+To be determined.
+
+### Version 0.2 (Alpha) 
 ##### STATUS: Not Started
 **Not for production use!** Focus to be determined after feedback from Beta testing.
 #### Features
 To be determined.
 
-### Version 1 (Beta) 
+### Version 0.1 (Beta) 
 ##### STATUS: In Development
 **Not for production use!** This release will test core functionality from installations on various platforms (macOS, Windows and Linux), adding, editing, deleting, and exporting to PDF of Sailors and their evals. The core focus will be on the E6 and below Sailors at this initial release.
 #### Features
