@@ -18,7 +18,7 @@ To be determined.
 **Not for production use!** This release will test core functionality from installations on various platforms (macOS, Windows and Linux), adding, editing, deleting, and exporting to PDF of Sailors and their evals. The core focus will be on the E6 and below Sailors at this initial release.
 #### Features
 * Export a pre-filled E6 and below evaluation PDF
-* View a list of Sailors currently in database
+* View a list of enlisted Sailors currently in database
 * View a prior created evaluations data on a per Sailor basis
 * Adding E6 and below Sailors
 * Editing E6 and below Sailors
