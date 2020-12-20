@@ -1,2 +1,2 @@
-# MacOS Development Notes
-Note for MacOS / OSX Developers - the main pdftk package for OSX is currently broken as of OS 10.11, but PDFLabs released an alternative build that should work normally on the platform: https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk_server-2.02-mac_osx-10.11-setup.pkg
+# PDF Decryption
+When getting field names from the PDFs if you encounter a password error, you can use the `qpdf` package to decrypt it. I used homebrew to install it and ran. `qpdf --decrypt input.pdf output.pdf`
