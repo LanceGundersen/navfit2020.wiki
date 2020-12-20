@@ -1,13 +1,13 @@
 # Roadmap
 ## Version x.x.x
-### STATUS: Not Started
+### STATUS: NOT STARTED
 Future development Placeholder
 #### Features
 To be finalized.
 - [ ] Exporting of a summary page
 
 ## Version 1.0.0
-### STATUS: Not Started
+### STATUS: NOT STARTED
 Focus to be determined after feedback from Alpha testing.
 #### Features
 To be finalized.
@@ -24,7 +24,7 @@ To be finalized.
 - [ ] Add privacy act information
 
 ## Version 0.x.x (Beta) 
-### STATUS: Not Started
+### STATUS: IN PROGRESS
 **Not for production use!** Focus to be determined after feedback from Beta testing.
 #### Development Goals
 **Not for production use!** This release tests minimum viable product (MVP) core functionality for adding, editing, deleting, and exporting to PDF of E7-E9 and W2-O6 Sailors and their evaluations/FITREPS.
