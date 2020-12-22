@@ -8,7 +8,7 @@ To be finalized.
 
 ## Version 1.0.0
 ### STATUS: NOT STARTED
-Focus to be determined after feedback from Alpha testing.
+Focus to be determined after feedback from Beta testing.
 #### Features
 To be finalized.
 - [ ] 75% Unit Test Coverage
@@ -25,11 +25,11 @@ To be finalized.
 
 ## Version 0.x.x (Beta) 
 ### STATUS: IN PROGRESS
-**Not for production use!** Focus to be determined after feedback from Beta testing.
+**Not for production use!** Focus to be determined after feedback from Alpha testing.
 #### Development Goals
 **Not for production use!** This release tests minimum viable product (MVP) core functionality for adding, editing, deleting, and exporting to PDF of E7-E9 and W2-O6 Sailors and their evaluations/FITREPS.
-- [ ] Adding E7-E9 Sailors
-- [ ] Adding evaluations for E7-E9
+- [x] Adding E7-E9 Sailors
+- [x] Adding evaluations for E7-E9
 - [ ] Adding W2-O6 Sailors
 - [ ] Adding FITREPS for W2-O6
 - [ ] Validate PDF exports are correct, some fillable form fields are missing on Navy forms.
