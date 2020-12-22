@@ -25,7 +25,7 @@ To be finalized.
 
 ## Version 0.x.x (Beta) 
 ### STATUS: IN PROGRESS
-**Not for production use!** Focus to be determined after feedback from Alpha testing.
+**Not for production use!** This release will be focused on adding E7-E9 and W2-06 functionality, code optimizations, and identification of GUI/form exporting bugs.
 #### Development Goals
 **Not for production use!** This release tests minimum viable product (MVP) core functionality for adding, editing, deleting, and exporting to PDF of E7-E9 and W2-O6 Sailors and their evaluations/FITREPS.
 - [x] Adding E7-E9 Sailors
